@@ -69,7 +69,7 @@ Both aggregate tables are refreshed using PostgreSQL's `INSERT ... ON CONFLICT D
 
 ## 📈 Power BI Dashboard
 
-![alt text](<Screenshot 2026-07-10 193912.png>)
+![alt text](image.png)
 
 The dashboard includes:
 
